@@ -21,6 +21,18 @@ Lalu buka `http://localhost:8000` di browser. (Bisa juga gunakan ekstensi Live S
 
 Nomor telepon ditulis dengan kode negara, hanya angka untuk tautan WhatsApp (contoh: `6281234567890`). Jangan masukkan data pribadi pengunjung ke dalam template.
 
+## Robots dan sitemap
+
+`robots.txt` mengizinkan mesin pencari merayapi situs. `sitemap.xml` berisi daftar halaman situs.
+Sebelum website dipublikasikan, ganti semua `https://example.com` di `sitemap.xml` dengan alamat website Anda yang sebenarnya, termasuk nama folder jika website berada di dalam folder.
+Kemudian tambahkan alamat lengkap sitemap ke `robots.txt`, misalnya:
+
+```text
+Sitemap: https://namabisnis.com/sitemap.xml
+```
+
+Letakkan `robots.txt` di akar domain (misalnya `https://namabisnis.com/robots.txt`). Jika website berada di dalam folder, alamat sitemap harus menyertakan nama folder tersebut.
+
 ## Halaman
 
 - `index.html` — halaman utama dan ringkasan layanan
